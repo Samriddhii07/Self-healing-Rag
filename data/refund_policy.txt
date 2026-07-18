@@ -1,0 +1,16 @@
+Acme Corp Refund Policy (Effective Jan 2026)
+
+Customers may request a full refund within 30 days of purchase, provided the product
+is unused and in its original packaging. Refunds are processed within 5-7 business days
+to the original payment method.
+
+Digital products (software licenses, downloadable content) are non-refundable once the
+license key has been activated, except where required by local consumer protection law.
+
+Subscription plans can be cancelled at any time. Cancelling does not trigger a prorated
+refund for the current billing period; access continues until the end of the paid period.
+
+Refund requests must be submitted through the support portal at support.acme.example.com
+or by emailing refunds@acme.example.com with the order number.
+
+Acme Corp does not offer refunds on gift cards or promotional credits.

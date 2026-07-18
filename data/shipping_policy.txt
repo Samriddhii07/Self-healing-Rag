@@ -1,0 +1,17 @@
+Acme Corp Shipping Policy
+
+Standard shipping within the continental US takes 5-8 business days and is free on
+orders over $50. Orders under $50 incur a flat $6.99 shipping fee.
+
+Expedited shipping (2-3 business days) is available at checkout for an additional
+$14.99, regardless of order size.
+
+Acme Corp currently ships to the United States, Canada, and the United Kingdom.
+International orders may be subject to customs duties, which are the responsibility
+of the customer.
+
+Once an order ships, customers receive a tracking link via email. Acme Corp is not
+responsible for delays caused by the carrier once the package has left the warehouse.
+
+Lost packages should be reported within 14 days of the estimated delivery date via
+the support portal.

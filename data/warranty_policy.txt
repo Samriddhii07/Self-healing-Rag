@@ -1,0 +1,15 @@
+Acme Corp Warranty Policy
+
+All hardware products purchased directly from Acme Corp come with a 1-year limited
+warranty covering manufacturing defects. The warranty does not cover accidental damage,
+water damage, or unauthorized repairs.
+
+To file a warranty claim, customers must provide proof of purchase and a description
+of the defect through the support portal. Approved claims result in either a repair
+or a replacement unit, at Acme Corp's discretion.
+
+Extended warranty plans (2-year and 3-year options) can be purchased within 30 days
+of the original purchase date for an additional fee, which varies by product category.
+
+Products purchased through third-party resellers are covered under the reseller's
+return policy, not Acme Corp's warranty, unless otherwise stated.
